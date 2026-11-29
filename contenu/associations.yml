@@ -347,3 +347,21 @@ associations:
     sources:
       - https://www.lelouroux.com/vie-locale/les-associations/
       - https://www.gralon.net/mairies-france/indre-et-loire/association-association-vie-et-village-le-louroux_W373001202.htm
+
+  - id: louans-en-fete
+    nom: Louans en Fête
+    commune: Louans
+    insee: "37134"
+    site: null
+    notes: >
+      Comité des fêtes de Louans, cité parmi les associations sur le site de la commune.
+      Selon le répertoire national des associations (RNA W373002392), il a été déclaré
+      le 2 mars 2018 pour l'« animation des fêtes locales ». D'après le bulletin municipal,
+      il organise notamment le feu de la Saint-Jean, en juin. Ce n'est pas une association
+      patrimoniale au sens strict : aucune association patrimoniale active n'a été trouvée
+      à Louans, l'Association louannaise pour la culture et l'environnement (ALCE) ayant
+      cessé ses activités en 2024. Site officiel non identifié.
+    sources:
+      - https://louans.eu/fr/as/774139/associations-24
+      - https://assoce.fr/waldec/W373002392/LOUANS-EN-FETE
+      - https://louans.eu/fr/pb/774490/229062/louans-infos-ndeg21
