@@ -92,7 +92,7 @@ Le corps Markdown, sous le second `---`, est le texte. Pas de champ `resume` : l
 Statuts acceptés par le schéma : `à vérifier`, `à valider`, `validé`, `publié`.
 
 - Fiche de patrimoine (bâtiment, personne, événement historique) : partir de `à vérifier`. `validé` seulement après relecture de François.
-- Animation : partir de `à valider`. Elle s’affiche comme les autres tant que `date_fin` (ou `date_debut`) n’est pas passée. Le statut n’est pas montré sur le site, ni indexé par la recherche. Une animation terminée disparaît des listes au build suivant, le fichier reste.
+- Animation : partir de `à valider`. Elle s’affiche tant que `date_fin` (ou `date_debut` s’il n’y a pas de fin) n’est pas antérieure à aujourd’hui, heure de Paris : le dernier jour reste visible. Le retrait se fait au build et, entre deux builds, par un script qui masque les éléments `data-fin`. La page `/agenda/<id>/` reste accessible et porte « Événement passé » ; elle n’est plus indexée par la recherche. Le fichier n’est pas supprimé. Le workflow Pages se relance chaque nuit (23 h 30 UTC).
 
 Exemple minimal, à adapter. Ne pas le copier tel quel dans `contenu/` : les faits et l’URL sont des emplacements.
 

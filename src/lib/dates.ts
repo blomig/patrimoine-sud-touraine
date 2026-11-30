@@ -95,6 +95,20 @@ export function formatPlage(debut: string | null | undefined, fin: string | null
   return formatDateSouple(debut || fin);
 }
 
+/** Dernier jour inclus, au format AAAA-MM-JJ. Sert à comparer avec aujourd’hui à Paris. */
+export function finInclusiveISO(
+  dateFin: string | null | undefined,
+  dateDebut: string | null | undefined,
+): string | null {
+  const fin = cleFin(dateFin) ?? cleFin(dateDebut);
+  if (fin == null) return null;
+  const annee = Math.trunc(fin / 10000);
+  const mois = Math.trunc((fin % 10000) / 100);
+  const jour = fin % 100;
+  const signe = annee < 0 ? '-' : '';
+  return `${signe}${String(Math.abs(annee)).padStart(4, '0')}-${String(mois).padStart(2, '0')}-${String(jour).padStart(2, '0')}`;
+}
+
 /** Vrai quand la fin de période est strictement avant aujourd’hui (fuseau de Paris). */
 export function periodeTerminee(
   dateFin: string | null | undefined,

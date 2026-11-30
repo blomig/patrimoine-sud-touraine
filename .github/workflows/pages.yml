@@ -1,6 +1,9 @@
 name: Pages
 
 on:
+  schedule:
+    # 23 h 30 UTC : 00 h 30 à Paris en hiver, 01 h 30 en été.
+    - cron: '30 23 * * *'
   push:
     branches: [main]
   pull_request:

@@ -25,8 +25,9 @@ type Props = {
   description?: string;
   jsonLd?: unknown;
   dublinCore?: Dublin | null;
+  indexer?: boolean;
 };
-const { titre, description = '', jsonLd = null, dublinCore = null } = Astro.props;
+const { titre, description = '', jsonLd = null, dublinCore = null, indexer = true } = Astro.props;
 const jsonLdTexte = jsonLd ? JSON.stringify(jsonLd).replaceAll('<', '\\u003c') : '';
 const site = chargerSite();
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -62,9 +63,43 @@ const estAccueil = Astro.url.pathname === import.meta.env.BASE_URL;
   <body>
     <a class="eviter" href="#contenu">Aller au contenu</a>
     <Entete />
-    <main id="contenu" class:list={[{ accueil: estAccueil }]} data-pagefind-body>
+    <main id="contenu" class:list={[{ accueil: estAccueil }]} data-pagefind-body={indexer ? true : undefined}>
       <slot />
     </main>
     <Pied />
+    <script is:inline>
+      (function () {
+        var aujourd = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Europe/Paris',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit',
+        }).format(new Date());
+        document.querySelectorAll('[data-fin]').forEach(function (element) {
+          var fin = element.getAttribute('data-fin');
+          if (fin && fin < aujourd) element.hidden = true;
+        });
+        var lignes = Array.prototype.slice.call(document.querySelectorAll('li[data-fin]'));
+        if (lignes.length === 0) return;
+        var restants = lignes.filter(function (ligne) { return !ligne.hidden; }).length;
+        document.querySelectorAll('[data-compte-agenda].compte-rubrique').forEach(function (element) {
+          element.textContent = '(' + restants + ')';
+        });
+        document.querySelectorAll('.nombre-agenda').forEach(function (element) {
+          element.textContent = String(restants);
+        });
+        document.querySelectorAll('.rubrique-commune').forEach(function (section) {
+          var items = section.querySelectorAll('li[data-fin]');
+          if (items.length && Array.prototype.every.call(items, function (item) { return item.hidden; })) {
+            section.hidden = true;
+          }
+        });
+        if (restants === 0) {
+          document.querySelectorAll('[data-compte-agenda], [data-lien-agenda]').forEach(function (element) {
+            element.hidden = true;
+          });
+        }
+      })();
+    </script>
   </body>
 </html>

@@ -1078,6 +1078,12 @@ span.nav-pastille.nav-pastille-vide {
   font-size: 0.85rem;
 }
 
+.mention-passee {
+  margin: 0 0 0.8rem;
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+
 .ligne-animations .recherche-menu {
   flex: 1 1 auto;
   width: auto;
