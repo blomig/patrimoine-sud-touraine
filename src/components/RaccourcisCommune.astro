@@ -17,8 +17,9 @@ const liens = categories.filter((categorie) => categorie.nombre > 0);
         <a
           href={withBase(`/communes/${slug}/${slugRubrique(categorie.titre)}/`)}
           aria-current={courant === slugRubrique(categorie.titre) ? 'page' : undefined}
+          data-compte-agenda={categorie.id === 'agenda' ? '' : undefined}
         >
-          {categorie.titre} ({categorie.nombre})
+          {categorie.titre} (<span class:list={[{ 'nombre-agenda': categorie.id === 'agenda' }]}>{categorie.nombre}</span>)
         </a>
       ))}
     </nav>

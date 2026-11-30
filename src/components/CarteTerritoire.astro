@@ -1,5 +1,5 @@
 ---
-import { communesCompletes } from '../lib/contenu';
+import { communesCompletes, ficheVisibleSurCommune } from '../lib/contenu';
 import { withBase } from '../lib/urls';
 import 'leaflet/dist/leaflet.css';
 
@@ -10,7 +10,7 @@ const meta = Object.fromEntries(
     commune.code,
     {
       href: withBase(`/communes/${commune.slug}/`),
-      count: commune.fiches.length,
+      count: commune.fiches.filter((fiche) => ficheVisibleSurCommune(fiche)).length,
       nom: commune.nom,
     },
   ]),

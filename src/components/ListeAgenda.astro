@@ -1,6 +1,6 @@
 ---
 import { hrefFiche, type Fiche } from '../lib/contenu';
-import { formatPlage } from '../lib/dates';
+import { finInclusiveISO, formatPlage } from '../lib/dates';
 import { withBase } from '../lib/urls';
 
 const { evenements } = Astro.props as { evenements: Fiche[] };
@@ -12,7 +12,7 @@ const { evenements } = Astro.props as { evenements: Fiche[] };
   ) : (
     <ul class="liste-agenda">
       {evenements.map((evenement) => (
-        <li>
+        <li data-fin={finInclusiveISO(evenement.data.date_fin, evenement.data.date_debut)}>
           <a class="ligne-agenda" href={withBase(hrefFiche(evenement))}>
             <span class="carte-plage">{formatPlage(evenement.data.date_debut, evenement.data.date_fin)}</span>
             <span class="ligne-agenda-titre">{evenement.data.titre}</span>

@@ -116,9 +116,10 @@ function rubriqueActive(titre: string): boolean {
               );
             }
             return (
-              <a
-                class="nav-pastille nav-pastille-animations"
-                data-rubrique={animations.id}
+                <a
+                  class="nav-pastille nav-pastille-animations"
+                  data-lien-agenda={contexteCommune ? '' : undefined}
+                  data-rubrique={animations.id}
                 href={href}
                 aria-current={
                   contexteCommune

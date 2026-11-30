@@ -5,7 +5,7 @@ import { agendaVisibleSi } from '../src/lib/agenda.ts';
 import { codeMerimee, codePalissy, codeWikidata, liensIdentifiants } from '../src/lib/identifiants.ts';
 import { jsonLdFiche, jsonLdSite, typeSchema } from '../src/lib/jsonld.ts';
 import { versCsv, ligneOuverte } from '../src/lib/export-ouvert.ts';
-import { cleDebut, cleFin, extraireHoraire, formatDateSouple, formatPlage, periodeTerminee } from '../src/lib/dates.ts';
+import { cleDebut, cleFin, extraireHoraire, finInclusiveISO, formatDateSouple, formatPlage, periodeTerminee } from '../src/lib/dates.ts';
 import { appliquerNombre, nombreFrancais } from '../src/lib/nombres.ts';
 import { lienTouteLaRubrique, slugRubrique } from '../src/lib/categories.ts';
 import { slugifier } from '../src/lib/slug.ts';
@@ -66,6 +66,10 @@ test('l’agenda montre « à valider » tant que la date n’est pas passée', 
   assert.equal(visible('validé', '2026-12-13', '2026-12-06'), false);
   assert.equal(periodeTerminee('2026-11-21', null, maintenant), false);
   assert.equal(periodeTerminee('2026-11-20', null, maintenant), true);
+  assert.equal(periodeTerminee(null, '2026-11-21', maintenant), false);
+  assert.equal(periodeTerminee(null, '2026-11-20', maintenant), true);
+  assert.equal(finInclusiveISO('2026-11', null), '2026-11-30');
+  assert.equal(finInclusiveISO(null, '2026-11-21'), '2026-11-21');
 });
 
 test('le contour de l’Indre-et-Loire est dans le dépôt', () => {

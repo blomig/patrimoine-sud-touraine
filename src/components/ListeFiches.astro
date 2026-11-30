@@ -1,6 +1,7 @@
 ---
 import CarteFiche from './CarteFiche.astro';
 import { extrait, hrefFiche, plage, themesConnus, type Fiche } from '../lib/contenu';
+import { finInclusiveISO } from '../lib/dates';
 import { themesDe } from '../lib/site';
 import { withBase } from '../lib/urls';
 
@@ -15,7 +16,7 @@ const { fiches } = Astro.props as { fiches: Fiche[] };
       {fiches.map((fiche) => {
         const { connus } = themesConnus(fiche, themesDe(fiche.data.categorie));
         return (
-            <li>
+            <li data-fin={fiche.data.categorie === 'agenda' ? finInclusiveISO(fiche.data.date_fin, fiche.data.date_debut) : undefined}>
             <CarteFiche
               href={withBase(hrefFiche(fiche))}
               titre={fiche.data.titre}

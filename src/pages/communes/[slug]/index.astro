@@ -54,7 +54,7 @@ const visibles = groupe.fiches.filter((fiche) => ficheVisibleSurCommune(fiche));
             <h2>
               <a href={href}>
                 {categorie.titre}
-                <span class="compte-rubrique">({fiches.length})</span>
+                <span class="compte-rubrique" data-compte-agenda={categorie.id === 'agenda' ? '' : undefined}>({fiches.length})</span>
               </a>
             </h2>
             <ListeFiches fiches={fiches} />

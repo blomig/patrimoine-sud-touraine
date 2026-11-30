@@ -1,6 +1,6 @@
 ---
 import { hrefFiche, type Fiche } from '../lib/contenu';
-import { extraireHoraire } from '../lib/dates';
+import { extraireHoraire, finInclusiveISO } from '../lib/dates';
 import { withBase } from '../lib/urls';
 
 const { evenements } = Astro.props as { evenements: Fiche[] };
@@ -13,7 +13,7 @@ const donnees = {
       horaire: extraireHoraire(evenement.data.periode),
       href: withBase(hrefFiche(evenement)),
       debut: evenement.data.date_debut,
-      fin: evenement.data.date_fin ?? evenement.data.date_debut,
+      fin: finInclusiveISO(evenement.data.date_fin, evenement.data.date_debut),
     })),
 };
 const json = JSON.stringify(donnees).replace(/</g, '\\u003c');
@@ -38,16 +38,17 @@ const json = JSON.stringify(donnees).replace(/</g, '\\u003c');
   const racine = document.querySelector<HTMLElement>('[data-agenda-calendrier]');
   const source = document.getElementById('donnees-agenda-mois');
   if (racine && source?.textContent) {
-    const { evenements } = JSON.parse(source.textContent) as {
+    const brut = JSON.parse(source.textContent) as {
       evenements: { titre: string; commune: string; horaire: string | null; href: string; debut: string; fin: string }[];
     };
-    const jours = ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.'];
     const aujourdhui = new Intl.DateTimeFormat('en-CA', {
       timeZone: 'Europe/Paris',
       year: 'numeric',
       month: '2-digit',
       day: '2-digit',
     }).format(new Date());
+    const evenements = brut.evenements.filter((evenement) => !evenement.fin || evenement.fin >= aujourdhui);
+    const jours = ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.'];
     let annee = Number(aujourdhui.slice(0, 4));
     let mois = Number(aujourdhui.slice(5, 7));
     const titre = racine.querySelector<HTMLElement>('[data-titre-mois]')!;

@@ -57,7 +57,7 @@ const couleurs: Record<string, string> = {
   <ul class="liste-points">
     {
       points.map((point) => (
-        <li>
+        <li data-fin={point.fin ?? undefined}>
           <a href={point.href}>{point.titre}</a>
           <span>
             {point.commune} · {point.categorieLabel}
@@ -88,7 +88,7 @@ const couleurs: Record<string, string> = {
 
     const brut = document.getElementById('points-carte')?.textContent ?? '{"points":[],"couleurs":{}}';
     const { points, couleurs } = JSON.parse(brut) as {
-      points: { titre: string; href: string; lat: number; lon: number; commune: string; categorie: string; categorieLabel: string }[];
+      points: { titre: string; href: string; lat: number; lon: number; commune: string; categorie: string; categorieLabel: string; fin?: string | null }[];
       couleurs: Record<string, string>;
     };
     const conteneur = document.getElementById('carte');
@@ -110,7 +110,15 @@ const couleurs: Record<string, string> = {
           };
           return table[caractere] ?? caractere;
         });
-      const marques = points.map((point) => {
+      const aujourd = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Europe/Paris',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+      }).format(new Date());
+      const marques = points
+        .filter((point) => !point.fin || point.fin >= aujourd)
+        .map((point) => {
         const icone = L.divIcon({
           className: 'marker-pin',
           html: `<span style="background:${couleurs[point.categorie] ?? '#1c2430'}"></span>`,

@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { agendaVisibleSi } from './agenda';
 import { estCategorie, type CategorieId } from './categories';
-import { cleDebut, formatPlage, periodeTerminee } from './dates';
+import { cleDebut, finInclusiveISO, formatPlage, periodeTerminee } from './dates';
 import { slugifier } from './slug';
 import { themesDe } from './site';
 import { communesDuTerritoire, type CommuneTerritoire } from './territoire';
@@ -173,6 +173,7 @@ export function pointsCarte(fiches: Fiche[]) {
       href: hrefFiche(fiche),
       lat: fiche.data.latitude as number,
       lon: fiche.data.longitude as number,
+      fin: fiche.data.categorie === 'agenda' ? finInclusiveISO(fiche.data.date_fin, fiche.data.date_debut) : null,
     }));
 }
 
