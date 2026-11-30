@@ -365,3 +365,35 @@ associations:
       - https://louans.eu/fr/as/774139/associations-24
       - https://assoce.fr/waldec/W373002392/LOUANS-EN-FETE
       - https://louans.eu/fr/pb/774490/229062/louans-infos-ndeg21
+
+  - id: trompes-de-chasse-de-marce
+    nom: Les Trompes de Chasse de Marcé
+    commune: Marcé-sur-Esves
+    insee: "37145"
+    site: null
+    notes: >
+      Association de sonneurs de trompe de chasse, citée parmi les associations sur le site
+      de la commune. D'après ce site, elle réunit une dizaine de sonneurs le lundi soir, à la
+      salle des fêtes en hiver et dans les prés de la commune aux beaux jours. Selon le
+      répertoire national des associations (RNA W373005693), elle a été déclarée en 2024
+      pour la répétition et le perfectionnement de la trompe de chasse et l'organisation de
+      prestations. Ce n'est pas une association patrimoniale au sens strict, mais elle fait
+      vivre une pratique musicale traditionnelle. Site officiel non identifié.
+    sources:
+      - https://www.marcesuresves.fr/fr/article/les-trompes-de-chasse-de-marce-14.html
+      - https://assoce.fr/waldec/W373005693/LES-TROMPES-DE-CHASSE-DE-MARC-
+
+  - id: ecuyers-de-l-histoire-marce
+    nom: Les Écuyers de l'Histoire
+    commune: Marcé-sur-Esves
+    insee: "37145"
+    site: null
+    notes: >
+      Association de Marcé-sur-Esves déclarée en 2024 selon le répertoire national des
+      associations (RNA W373005695). Son objet déclaré est de réunir des « cavaliers de
+      reconstitution historique ». Les sources consultées ne disent rien de ses activités
+      ni des périodes historiques qu'elle représente. Elle n'est pas citée sur le site de la
+      commune. Site officiel non identifié.
+    sources:
+      - https://assoce.fr/departement/37/INDRE-ET-LOIRE/commune/37145/Marc%C3%A9-sur-Esves
+      - https://assoce.fr/waldec/W373005695/LES-CUYERS-DE-L-HISTOIRE
