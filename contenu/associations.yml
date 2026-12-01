@@ -397,3 +397,26 @@ associations:
     sources:
       - https://assoce.fr/departement/37/INDRE-ET-LOIRE/commune/37145/Marc%C3%A9-sur-Esves
       - https://assoce.fr/waldec/W373005695/LES-CUYERS-DE-L-HISTOIRE
+
+  - id: comite-des-fetes-de-mouzay
+    nom: Comité des fêtes de Mouzay
+    commune: Mouzay
+    insee: "37162"
+    site: null
+    notes: >
+      Association déclarée en 1972 pour l'organisation de fêtes (répertoire national des
+      associations, RNA W373001701), toujours active d'après sa dernière déclaration (2026).
+      Le site de la commune la présente comme l'animatrice d'un « café éphémère » à thèmes,
+      certains liés au patrimoine (collections de jouets et de jeux anciens, « la vie au
+      bistro », expositions de photographies, vins de Touraine en novembre 2019). Elle
+      organise aussi la brocante annuelle, au stade, annoncée pour le 6 juin 2027. Ce n'est
+      pas une association patrimoniale au sens strict. L'association patrimoniale de la
+      commune, Mouzay et son passé (créée en 1983, RNA W373001439), qui organisait des
+      expositions annuelles et avait retrouvé les dessins du château disparu, a été dissoute
+      le 28 septembre 2022. Site officiel non identifié.
+    sources:
+      - https://mouzay.fr/vie-associative-economique/les-associations/
+      - https://assoce.fr/waldec/W373001701/COMITES-DES-FETES-DE-MOUZAY
+      - https://assoce.fr/waldec/W373001439/ASSOCIATION-MOUZAY-ET-SON-PASSE
+      - https://mouzay.fr/vins-de-touraine/
+      - https://brocabrac.fr/37/mouzay/1381349-brocante
