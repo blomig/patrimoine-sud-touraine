@@ -441,3 +441,38 @@ associations:
       - https://www.mairiedesaintsenoch.fr/fr/categorie/vie-locale/liste-des-associations-5.html
       - https://assoce.fr/waldec/W373000444/COMITE-DES-FETES-DE-LA-COMMUNE-DE-SAINT-SENOCH
       - https://www.helloasso.com/associations/comite-des-fetes-de-saint-senoch/evenements/marche-de-noel
+
+  - id: comite-des-fetes-de-varennes
+    nom: Comité des fêtes de Varennes
+    commune: Varennes
+    insee: "37265"
+    site: null
+    notes: >
+      Association déclarée le 26 septembre 1995 pour « animer et promouvoir le village de
+      Varennes » (répertoire national des associations, RNA W373000012). Elle figure dans la
+      liste des associations du site de la commune et du bulletin municipal de janvier 2026,
+      avec une page Facebook. Ce n'est pas une association patrimoniale : aucune association
+      d'histoire ou de patrimoine propre à Varennes n'a été trouvée dans le répertoire ni sur
+      le site de la commune. Site officiel non identifié.
+    sources:
+      - https://www.mairie-varennes37.fr/fr/rb/339341/assos-a-varennes
+      - https://assoce.fr/waldec/W373000012/COMITE-DES-FETES-DE-VARENNES
+      - https://api.neopse.com/rest/site/files/download/2109047
+
+  - id: varennes-generations
+    nom: Varennes Générations
+    commune: Varennes
+    insee: "37265"
+    site: null
+    notes: >
+      Association intergénérationnelle déclarée le 25 avril 1978 (RNA W373000281), qui a pour
+      objet de créer et d'animer des liens d'amitié entre ses membres. D'après le bulletin
+      municipal de janvier 2026, elle organise des sorties, une fête de l'Amitié, des balades
+      de printemps et un marché de Noël, et soutient l'école. Selon l'annonce de la mairie du
+      27 novembre 2026, elle a reçu le premier prix national du concours Générations Actions
+      2026 pour « Les Balades Nature ». Ce n'est pas une association patrimoniale.
+    sources:
+      - https://www.mairie-varennes37.fr/fr/rb/339341/assos-a-varennes
+      - https://assoce.fr/waldec/W373000281/ASSOCIATION-INTERG-N-RATIONNELLE-VARENNES-G-N-RATIONS
+      - https://api.neopse.com/rest/site/files/download/2109047
+      - https://app.panneaupocket.com/ville/1368819560-varennes-37600
