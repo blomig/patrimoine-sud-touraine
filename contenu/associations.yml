@@ -476,3 +476,66 @@ associations:
       - https://assoce.fr/waldec/W373000281/ASSOCIATION-INTERG-N-RATIONNELLE-VARENNES-G-N-RATIONS
       - https://api.neopse.com/rest/site/files/download/2109047
       - https://app.panneaupocket.com/ville/1368819560-varennes-37600
+
+  - id: c-est-a-vou
+    nom: C'est à Vou
+    commune: Vou
+    insee: "37280"
+    site: null
+    notes: >
+      Association de préservation du patrimoine déclarée le 12 février 2026 (répertoire national
+      des associations, RNA W373005792), publiée au Journal officiel le 17 février 2026. Son
+      objet concerne le château du Verger : sauvegarde et amélioration du bâti, de ses chemins et
+      de son parc, organisation ou accueil d'événements, promotion et mise en valeur du site.
+      L'adresse web indiquée dans l'annuaire mène à un site qui présente le château, propriété
+      privée, et non à une page de l'association : aucun site officiel de l'association n'a été
+      identifié.
+    sources:
+      - https://assoce.fr/waldec/W373005792/C-EST-A-VOU
+      - https://pop.culture.gouv.fr/notice/merimee/PA00098296
+
+  - id: comite-d-animation-rurale-des-valois
+    nom: Comité d'animation rurale des Valois
+    commune: Vou
+    insee: "37280"
+    site: null
+    notes: >
+      Association déclarée le 10 février 1978 (RNA W373001613), dont le siège est à la mairie de
+      Vou, pour « maintenir une certaine animation dans la commune et organiser des loisirs ».
+      D'après les bulletins municipaux, elle organise chaque année un concours de pétanque en
+      juillet, des concerts dans l'église (concerts de l'Avent fin novembre 2026) et le repas de
+      la Saint-Éloi. Ce n'est pas une association patrimoniale.
+    sources:
+      - https://assoce.fr/waldec/W373001613/COMITE-D-ANIMATION-RURALE-DES-VALOIS
+      - https://www.mairiedevou.fr/galerie
+      - https://www.mairiedevou.fr/
+
+  - id: amicale-des-jeunes-de-vou
+    nom: Amicale des jeunes de Vou
+    commune: Vou
+    insee: "37280"
+    site: null
+    notes: >
+      Association déclarée le 22 juin 1982 (RNA W373000523), qui a pour objet la création de
+      manifestations « pour les jeunes et les moins jeunes ». D'après les bulletins municipaux,
+      elle organise la fête estivale de Vou, avec feu d'artifice (relancée le 5 août 2023), tenue
+      en 2025 au château du Verger avec des films sur le patrimoine local. Ce n'est pas une
+      association patrimoniale.
+    sources:
+      - https://assoce.fr/waldec/W373000523/AMICALE-DES-JEUNES-DE-VOU
+      - https://www.mairiedevou.fr/galerie
+
+  - id: le-rendez-vou
+    nom: Le Rendez-Vou
+    commune: Vou
+    insee: "37280"
+    site: null
+    notes: >
+      Association déclarée le 5 juillet 2023 (RNA W373005659), dont le siège est à la mairie, pour
+      donner accès à des outils administratifs et à des ressources mutualisées dans un esprit
+      d'éducation populaire et d'autogestion. D'après le bulletin municipal de 2026, elle porte
+      l'épicerie collaborative installée dans le point de vente partagé de la maison Manceau et
+      organise des soirées « bar éphémère ». Ce n'est pas une association patrimoniale.
+    sources:
+      - https://assoce.fr/waldec/W373005659/LE-RENDEZ-VOU
+      - https://www.mairiedevou.fr/galerie
