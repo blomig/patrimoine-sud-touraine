@@ -539,3 +539,78 @@ associations:
     sources:
       - https://assoce.fr/waldec/W373005659/LE-RENDEZ-VOU
       - https://www.mairiedevou.fr/galerie
+
+  - id: festez-saint-martin
+    nom: Festez Saint-Martin
+    commune: Esves-le-Moutier
+    insee: "37103"
+    site: null
+    notes: >
+      Association culturelle déclarée le 17 juin 2006 (RNA W373000041), dont le siège est à
+      Esves-le-Moutier. Son objet est de participer à l'organisation de manifestations autour
+      des chemins de randonnée, des monuments ou des lieux en rapport avec saint Martin, sur les
+      communes de Betz-le-Château et d'Esves-le-Moutier, où se trouvent les Fontaines rouges et
+      la fontaine Saint-Martin. Les sources consultées ne décrivent pas ses activités récentes.
+    sources:
+      - https://assoce.fr/waldec/W373000041/FESTEZ-SAINT-MARTIN
+
+  - id: association-le-val-de-l-esves
+    nom: Association Le Val de l'Esves
+    commune: Esves-le-Moutier
+    insee: "37103"
+    site: null
+    notes: >
+      Association déclarée le 15 avril 1993 (RNA W373001195), dont le siège est à la mairie
+      d'Esves-le-Moutier, pour « la mise en valeur du patrimoine naturel de la vallée de
+      l'Esves ». Les sources consultées ne décrivent pas ses activités.
+    sources:
+      - https://assoce.fr/waldec/W373001195/ASSOCIATION-LE-VAL-DE-L-ESVES
+
+  - id: comite-des-fetes-d-esves-le-moutier
+    nom: Comité des fêtes d'Esves-le-Moutier
+    commune: Esves-le-Moutier
+    insee: "37103"
+    site: null
+    notes: >
+      Association déclarée le 11 avril 1974 (RNA W373000245), dont l'objet est l'organisation
+      des fêtes locales ; dernière déclaration publiée au Journal officiel en juin 2016. Ce n'est
+      pas une association patrimoniale.
+    sources:
+      - https://assoce.fr/waldec/W373000245/COMITE-DES-FETES-D-ESVES-LE-MOUTIER
+
+  - id: pour-que-vive-esves-le-moutier
+    nom: Association Pour que vive… Esves-le-Moutier
+    commune: Esves-le-Moutier
+    insee: "37103"
+    site: null
+    notes: >
+      Association déclarée le 18 février 1999 (RNA W373001016), pour « mettre en œuvre toutes
+      actions visant à animer le quotidien des habitants d'Esves-le-Moutier et de ses environs ».
+      Ce n'est pas une association patrimoniale.
+    sources:
+      - https://assoce.fr/waldec/W373001016/ASSOCIATION-POUR-QUE-VIVE-ESVES-LE-MOUTIER
+
+  - id: les-chevaliers-esvanais
+    nom: Les Chevaliers Esvanais
+    commune: Esves-le-Moutier
+    insee: "37103"
+    site: null
+    notes: >
+      Association culturelle déclarée le 30 janvier 2009 (RNA W373000651), dont le siège est à
+      la mairie d'Esves-le-Moutier. Son objet est de participer à des manifestations, ou d'en
+      organiser, sur tout le « Pays Touraine Côté Sud », à la demande d'associations, de communes
+      ou de collectivités. Les sources consultées ne précisent pas la nature de ces animations.
+    sources:
+      - https://assoce.fr/waldec/W373000651/LES-CHEVALIERS-ESVANAIS
+
+  - id: association-mauvieres
+    nom: Association Mauvières
+    commune: Esves-le-Moutier
+    insee: "37103"
+    site: null
+    notes: >
+      Association déclarée le 14 octobre 2020 (RNA W373005534), pour la découverte de la culture
+      du safran, le développement et la promotion du safran et des produits locaux, et la
+      découverte de la micro-culture. Ce n'est pas une association patrimoniale.
+    sources:
+      - https://assoce.fr/waldec/W373005534/ASSOCIATION-MAUVI-RES
