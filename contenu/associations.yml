@@ -614,3 +614,76 @@ associations:
       découverte de la micro-culture. Ce n'est pas une association patrimoniale.
     sources:
       - https://assoce.fr/waldec/W373005534/ASSOCIATION-MAUVI-RES
+
+  - id: sauvegarde-mise-en-valeur-epinay
+    nom: Association pour la sauvegarde et la mise en valeur de l'Épinay
+    commune: Dolus-le-Sec
+    insee: "37097"
+    site: null
+    notes: >
+      Association déclarée le 25 juillet 1997 (RNA W373001036), dont le siège est à
+      Dolus-le-Sec. Son objet est la « sauvegarde et mise en valeur de l'Épinay et de son
+      patrimoine » (fiche du château de l'Épinay). Les sources consultées ne décrivent pas ses
+      activités récentes.
+    sources:
+      - https://assoce.fr/waldec/W373001036/ASSOCIATION-POUR-LA-SAUVEGARDE-ET-LA-MISE-EN-VALEUR-DE-L-EPINAY
+
+  - id: comite-des-fetes-dolus-le-sec
+    nom: Comité des fêtes de Dolus-le-Sec
+    commune: Dolus-le-Sec
+    insee: "37097"
+    site: null
+    notes: >
+      Association déclarée le 20 février 1967 (RNA W373000329), pour « divertir et cultiver par
+      des spectacles et fêtes ». D'après sa page sur le site de la mairie, elle organise une
+      randonnée-brocante, un ball-trap et la fête nationale (concours de pétanque, repas et
+      soirée dansante). Ce n'est pas une association patrimoniale.
+    sources:
+      - https://assoce.fr/waldec/W373000329/COMITE-DES-FETES
+      - https://www.doluslesec.fr/le-comite-des-fetes-article-5-0-33.html
+
+  - id: club-de-l-esperance-dolus-le-sec
+    nom: Club de l'Espérance
+    commune: Dolus-le-Sec
+    insee: "37097"
+    site: null
+    notes: >
+      Association déclarée le 5 août 1977 (RNA W373000277), pour les loisirs et les activités
+      des personnes retraitées. Sa page sur le site de la mairie cite des concours de belote à
+      la salle des fêtes et des concours de pétanque interclubs. Ce n'est pas une association
+      patrimoniale.
+    sources:
+      - https://assoce.fr/waldec/W373000277/CLUB-DE-L-ESPERANCE
+      - https://www.doluslesec.fr/esperance-article-5-0-32.html
+
+  - id: phare-en-dol
+    nom: Phare en Dol'
+    commune: Dolus-le-Sec
+    insee: "37097"
+    site: null
+    notes: >
+      Association déclarée le 22 novembre 2021 (RNA W373005577) : tiers-lieu et café associatif
+      au cœur du village, qui participe à l'animation de la vie sociale et culturelle locale.
+      D'après le site de la mairie, elle ouvre un « bibliobar » deux samedis par mois avec la
+      bibliothèque et propose jeux de société, ateliers et un atelier théâtre pour enfants. Ce
+      n'est pas une association patrimoniale.
+    sources:
+      - https://assoce.fr/waldec/W373005577/PHARE-EN-DOL-
+      - https://www.doluslesec.fr/phare-en-dol-article-5-0-64.html
+
+  - id: unc-dolus-le-sec
+    nom: Union nationale des combattants, association locale de Dolus-le-Sec
+    commune: Dolus-le-Sec
+    insee: "37097"
+    site: null
+    notes: >
+      Association déclarée le 23 juillet 1971 (RNA W373000340), créée par les anciens
+      combattants d'Afrique du Nord de la commune et adhérente à l'Union nationale des
+      combattants. D'après le site de la mairie, elle organise chaque année les cérémonies du
+      souvenir au monument aux morts, place de l'Église, et se rend sur les lieux de mémoire de
+      la commune, dont la stèle de Juche-Grolle. En 2015, elle a coorganisé une exposition sur
+      les maquis Conty-Frelon et Césario.
+    sources:
+      - https://assoce.fr/waldec/W373000340/UNION-NATIONALE-DES-COMBATTANTS-FEDERATION-D-INDRE-ET-LOIRE-ASSOCIATION-LOCALE-FEDEREE-DE-DOLUS-LE-SEC
+      - https://www.doluslesec.fr/union-nationale-des-combattants-article-5-0-37.html
+      - https://www.doluslesec.fr/medias/ASSOCIATIONS/Anciens%20Combattants/Dolus%20se%20souvient.pdf
