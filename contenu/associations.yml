@@ -687,3 +687,64 @@ associations:
       - https://assoce.fr/waldec/W373000340/UNION-NATIONALE-DES-COMBATTANTS-FEDERATION-D-INDRE-ET-LOIRE-ASSOCIATION-LOCALE-FEDEREE-DE-DOLUS-LE-SEC
       - https://www.doluslesec.fr/union-nationale-des-combattants-article-5-0-37.html
       - https://www.doluslesec.fr/medias/ASSOCIATIONS/Anciens%20Combattants/Dolus%20se%20souvient.pdf
+
+  - id: moulin-de-l-etang-chanceaux-pres-loches
+    nom: Moulin de l'Étang à Chanceaux-près-Loches
+    commune: Chanceaux-près-Loches
+    insee: "37053"
+    site: null
+    notes: >
+      Association déclarée le 15 janvier 1976 (RNA W373001649), classée dans le domaine
+      du patrimoine, avec son siège au moulin de l'Étang. D'après le Répertoire national
+      des associations, elle a pour objet de protéger la zone dénommée vallon de Vauzelle et
+      de seconder les efforts des municipalités et des occupants pour garder à ce vallon
+      son caractère agricole et rural.
+    sources:
+      - https://repertoiredesassociations.fr/france/centre-val-de-loire/indre-et-loire/chanceaux-pres-loches/moulin-de-l-etang-a-chamceaux-pres-loches/w373001649.html
+      - https://toutsurmacommune.fr/france/centre-val-de-loire/indre-et-loire/chanceaux-pres-loches/37053/associations/liste-associations/
+
+  - id: protection-village-de-l-etang-chanceaux-pres-loches
+    nom: Association pour la protection et la défense de l'environnement du village de l'Étang et de sa vallée
+    commune: Chanceaux-près-Loches
+    insee: "37053"
+    site: null
+    notes: >
+      Association déclarée le 13 février 1990 (RNA W373001272), avec son siège au moulin
+      de l'Étang. Son objet déclaré est la protection de la nature, des sites et de
+      l'environnement, la lutte contre les nuisances et l'amélioration du cadre de vie.
+      C'est une association d'environnement plutôt que de patrimoine bâti.
+    sources:
+      - https://repertoiredesassociations.fr/france/centre-val-de-loire/indre-et-loire/chanceaux-pres-loches/association-pour-la-protection-et-la-defense-de-l-environnement-du-village-de-l-etang-et-de-sa-vallee/w373001272.html
+      - https://toutsurmacommune.fr/france/centre-val-de-loire/indre-et-loire/chanceaux-pres-loches/37053/associations/liste-associations/
+
+  - id: amis-du-pays-plantagenet
+    nom: Les Amis du Pays Plantagenêt
+    commune: Chanceaux-près-Loches
+    insee: "37053"
+    site: null
+    notes: >
+      Association déclarée le 6 novembre 1992 (RNA W373001151), classée dans le domaine
+      du patrimoine, avec son siège allée Valérie-Schneider. Son objet déclaré est de
+      développer la clientèle touristique du sud de la Touraine, de mettre en valeur le
+      patrimoine naturel du Pays Plantagenêt et d'établir le contact avec une clientèle
+      franco-anglaise et européenne. Son activité actuelle n'a pas été vérifiée.
+    sources:
+      - https://repertoiredesassociations.fr/france/centre-val-de-loire/indre-et-loire/chanceaux-pres-loches/les-amis-du-pays-plantagenet/w373001151.html
+      - https://toutsurmacommune.fr/france/centre-val-de-loire/indre-et-loire/chanceaux-pres-loches/37053/associations/liste-associations/
+
+  - id: europe-touraine-culture-et-communication
+    nom: Europe Touraine Culture et Communication (La Forêt des Livres)
+    commune: Chanceaux-près-Loches
+    insee: "37053"
+    site: "https://www.laforetdeslivres.com"
+    notes: >
+      Association déclarée le 5 août 1992 (RNA W922008769), avec son siège allée
+      Valérie-Schneider. Elle organise la manifestation littéraire créée en 1995 par
+      Gonzague Saint-Bris, La Forêt des Livres, devenue après 2017 « Les écrivains chez
+      Gonzague Saint Bris », le dernier dimanche d'août autour du Chalet des chasseurs.
+      Selon ses annonces, la famille du fondateur souhaite faire du chalet une maison
+      d'écrivain. Ce n'est pas une association patrimoniale au sens strict.
+    sources:
+      - https://repertoiredesassociations.fr/france/centre-val-de-loire/indre-et-loire/chanceaux-pres-loches/europe-touraine-culture-et-communication/w922008769.html
+      - https://fr.wikipedia.org/wiki/La_For%C3%AAt_des_livres
+      - https://opalebd.com/festivals/details/1905
