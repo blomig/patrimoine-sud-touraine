@@ -58,7 +58,7 @@ function rubriqueActive(titre: string): boolean {
 }
 ---
 
-<header class:list={['entete', estAccueil && 'entete-accueil']} data-pagefind-ignore>
+<header class:list={['entete', estAccueil && 'entete-accueil', contexteCommune && 'entete-commune']} data-pagefind-ignore>
   <div class="entete-bloc">
     <div class="entete-haut">
       <a class="nom-site" href={withBase('/')}>{site.titre}</a>

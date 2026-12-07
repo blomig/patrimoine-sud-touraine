@@ -33,7 +33,15 @@ const conteneurId = `carte-${identifiant}`;
   role="region"
   aria-label="Carte fixe des 67 communes de Loches Sud Touraine"
   data-source={sourceId}
-></div>
+>
+  {
+    identifiant === 'accueil' && (
+      <p class="consigne-carte">
+        Sélectionner la commune pour en saisir toutes les informations patrimoine
+      </p>
+    )
+  }
+</div>
 <p class="mention-carte">
   Contours des 67 communes simplifiés, issus de geo.api.gouv.fr (EPCI 200071587), conservés dans
   le dépôt. La carte ne se déplace pas : survolez une commune, ou cliquez pour ouvrir sa page.

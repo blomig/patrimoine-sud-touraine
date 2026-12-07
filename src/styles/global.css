@@ -9,6 +9,8 @@
   --accent: #1f3a6b;
   /* #e8731a sur le fond #f3ecdf : 2,6:1. #b1460a reste un orange chaud et passe 4,5:1. */
   --orange: #b1460a;
+  /* #e00000 sur #f3ecdf : 4,3:1. #d00000 reste vif et passe 4,5:1. */
+  --rouge-vif: #d00000;
   --titre: "Source Serif 4", Georgia, "Times New Roman", serif;
   --texte: "Source Sans 3", "Segoe UI", sans-serif;
   --mesure: 46rem;
@@ -1045,7 +1047,54 @@ span.nav-pastille.nav-pastille-vide {
 }
 
 .contexte-commune-liens a {
-  color: var(--encre-douce);
+  font-family: inherit;
+  font-weight: 700;
+  color: var(--rouge-vif);
+}
+
+.contexte-commune-liens a:focus-visible {
+  outline: 3px solid #1f3a6b;
+  outline-offset: 3px;
+}
+
+/* Environ 20 % moins hauts que le bandeau général : interligne 1 et padding vertical réduit. */
+.entete-commune .nav-rubriques .nav-pastille {
+  font-size: 0.95rem;
+  line-height: 1;
+  padding-block: 0.18rem;
+  min-height: 2.2rem;
+}
+
+main.accueil .consigne-carte {
+  position: absolute;
+  z-index: 500;
+  right: 5px;
+  bottom: 5px;
+  box-sizing: border-box;
+  width: 25%;
+  min-height: 25%;
+  margin: 0;
+  padding: 0.4rem 0.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--fond);
+  border: 1px solid var(--orange);
+  color: var(--rouge-vif);
+  font-weight: 700;
+  font-size: 0.78rem;
+  line-height: 1.15;
+  pointer-events: none;
+}
+
+main.accueil .plan.plan-communes {
+  position: relative;
+}
+
+/* L’encadré occupe le coin des contrôles : les décaler s’ils sont affichés. */
+main.accueil .plan-communes .leaflet-bottom.leaflet-right {
+  margin-bottom: calc(25% + 10px);
 }
 
 .raccourcis-commune {
@@ -1527,6 +1576,17 @@ button.agenda-numero {
   .entete-accueil .recherche-menu input {
     font-size: 0.92rem;
     padding-left: 0.65rem;
+  }
+
+  main.accueil .consigne-carte {
+    width: min(46%, 11.5rem);
+    min-height: 0;
+    font-size: 0.75rem;
+    line-height: 1.2;
+  }
+
+  main.accueil .plan-communes .leaflet-bottom.leaflet-right {
+    margin-bottom: 5.5rem;
   }
 }
 
