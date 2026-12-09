@@ -20,4 +20,4 @@ sources:
 image: null
 ---
 
-Concert de Noël annoncé le dimanche 6 décembre 2026, de 16 h à 18 h, à l'abbatiale Saint-Pierre de Beaulieu-lès-Loches, par l'ensemble vocal Allegria. Le programme cité par l'office de tourisme mêle des pièces de Noël (dont des louanges à Marie). Le tarif n'est pas précisé dans la fiche consultée. Le site n'a pas encore de fiche sur l'abbatiale.
+Concert de Noël annoncé le dimanche 6 décembre 2026, de 16 h à 18 h, à l'abbatiale Saint-Pierre de Beaulieu-lès-Loches, par l'ensemble vocal Allegria. Le programme cité par l'office de tourisme mêle des pièces de Noël (dont des louanges à Marie). Le tarif n'est pas précisé dans la fiche consultée. L'histoire de l'édifice est présentée dans la fiche « L'église abbatiale Saint-Pierre-Saint-Paul et son grand clocher » de Beaulieu-lès-Loches.

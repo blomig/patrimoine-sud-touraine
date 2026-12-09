@@ -1,0 +1,32 @@
+---
+id: "beaulieu-les-loches-couvent-des-viantaises"
+titre: "Le couvent des Viantaises"
+categorie: "batiments-anciens-disparus"
+themes:
+  - "edifices-religieux-disparus"
+commune: "Beaulieu-lès-Loches"
+insee: "37020"
+latitude: null
+longitude: null
+periode: "Fondé en 1643, dissous en 1791"
+date_debut: "1643"
+date_fin: "1791"
+merimee: null
+statut: "à vérifier"
+sources:
+  - titre: "J.-X. Carré de Busserolle, Dictionnaire géographique, historique et biographique d'Indre-et-Loire, t. I (1878), article « Beaulieu », p. 165-172 (Internet Archive)"
+    url: "https://archive.org/details/dictionnairegog02bussgoog"
+  - titre: "Beaulieu-lès-Loches (Wikipédia)"
+    url: "https://fr.wikipedia.org/wiki/Beaulieu-lès-Loches"
+  - titre: "Annuaire des associations 2024 (mairie de Beaulieu-lès-Loches, PDF)"
+    url: "https://www.beaulieulesloches.eu/medias/Annuaires/Annuaire_associations_2024-septembre.pdf"
+  - titre: "Beaulieu-lès-Loches, Petite Cité de Caractère (Touraine Val de Loire, agence départementale du tourisme)"
+    url: "https://www.tourainevaldeloire.com/decouvrir/villes-et-villages/petites-cites-de-caractere/beaulieu-les-loches/"
+image: null
+---
+
+Le prieuré des Filles de la Mère de Dieu, chanoinesses régulières de Saint-Augustin, est fondé en 1643 dans la paroisse Saint-Laurent. Busserolle attribue la fondation à Charles de Boursault, marquis de Viantais, seigneur de Bridoré et maréchal de camp ; Wikipédia l'attribue à ses filles, Catherine-Angélique et Renée-Thérèse de Boursault. Dans le pays, on l'appelle le couvent des Viantaises. La première prieure, Catherine-Angélique de Boursault, venait du prieuré Sainte-Véronique de Blois.
+
+En 1728, la communauté compte quarante-cinq religieuses, vêtues de serge blanche. Le couvent, richement doté, possède notamment des terres à Bridoré et à La Chapelle-Saint-Hippolyte. Selon Wikipédia, les religieuses venaient de grandes familles de la région ; isolé par un mur de cinq mètres de haut, toujours visible, le couvent occupait une zone marécageuse où plusieurs jeunes religieuses moururent de fièvre. Il est dissous en 1791, les religieuses s'étant opposées à la réorganisation de l'Église sous la Révolution. Busserolle écrit que les bâtiments claustraux ont été abattus au commencement du XIXe siècle.
+
+Le site accueille aujourd'hui les jardins partagés des Viantaises, gérés par l'association Les Petits Jardins de Beaulieu, une guinguette et un espace de jeux pour enfants.

@@ -748,3 +748,46 @@ associations:
       - https://repertoiredesassociations.fr/france/centre-val-de-loire/indre-et-loire/chanceaux-pres-loches/europe-touraine-culture-et-communication/w922008769.html
       - https://fr.wikipedia.org/wiki/La_For%C3%AAt_des_livres
       - https://opalebd.com/festivals/details/1905
+
+  - id: amis-de-saint-laurent-beaulieu
+    nom: Les Amis de Saint-Laurent
+    commune: Beaulieu-lès-Loches
+    insee: "37020"
+    site: "http://www.solstice-festival.com"
+    notes: >
+      Association déclarée le 5 juillet 1985 (RNA W373000116), avec son siège place du
+      Maréchal-Leclerc. Son objet déclaré est d'organiser des manifestations artistiques et
+      culturelles dans l'ancienne église Saint-Laurent et dans la ville, de promouvoir les
+      trésors archéologiques de cette église et de contribuer à la sauvegarde du patrimoine
+      bellilocien. Elle organise depuis 1986 le festival gratuit du Solstice, en juin.
+    sources:
+      - https://assoce.fr/waldec/W373000116/ASSOCIATION-LES-AMIS-DE-SAINT-LAURENT
+      - https://www.beaulieulesloches.eu/medias/Annuaires/Annuaire_associations_2024-septembre.pdf
+
+  - id: a2m-beaulieu-moulin-des-mecaniciens
+    nom: A2M Beaulieu (Association du Moulin des Mécaniciens de Beaulieu)
+    commune: Beaulieu-lès-Loches
+    insee: "37020"
+    site: "https://www.a2mbeaulieu.fr/fr/"
+    notes: >
+      Association fondée en 2016 pour sauver et faire connaître le moulin des Mécaniciens,
+      ancien moulin à tan devenu atelier de mécanique hydraulique, à l'abandon depuis 1972.
+      Ses bénévoles ont dégagé le site, restauré la roue à aubes et une quinzaine de
+      machines-outils, et assurent les visites d'avril à octobre (Journées des moulins,
+      Journées européennes du patrimoine, groupes sur réservation). Numéro RNA non relevé.
+    sources:
+      - https://www.a2mbeaulieu.fr/fr/
+      - https://www.beaulieulesloches.eu/fr/article/le-moulin-des-mecaniciens-160.html
+
+  - id: dans-les-pas-de-juan-gris
+    nom: Dans les pas de Juan Gris
+    commune: Beaulieu-lès-Loches
+    insee: "37020"
+    site: null
+    notes: >
+      Association citée dans l'annuaire municipal de 2024 : conception et organisation
+      d'événements culturels pour faire connaître l'œuvre du peintre Juan Gris, qui séjourna
+      à Beaulieu en 1916, 1918 et 1920, et des artistes avec qui il a collaboré. Date de
+      déclaration et activité actuelle non vérifiées.
+    sources:
+      - https://www.beaulieulesloches.eu/medias/Annuaires/Annuaire_associations_2024-septembre.pdf
