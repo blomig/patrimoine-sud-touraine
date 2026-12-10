@@ -791,3 +791,33 @@ associations:
       déclaration et activité actuelle non vérifiées.
     sources:
       - https://www.beaulieulesloches.eu/medias/Annuaires/Annuaire_associations_2024-septembre.pdf
+
+  - id: comite-des-fetes-de-perrusson
+    nom: Comité des fêtes de Perrusson
+    commune: Perrusson
+    insee: "37183"
+    site: null
+    notes: >
+      Association déclarée le 15 février 1947 (RNA W373000019), avec son siège place de la
+      Mairie. Elle figure dans la liste des associations publiée par la mairie. Aucune
+      association consacrée spécifiquement au patrimoine n'a été trouvée à Perrusson ;
+      activités patrimoniales éventuelles non vérifiées.
+    sources:
+      - https://assoce.fr/waldec/W373000019/COMITE-DES-FETES-DE-PERRUSSON
+      - https://www.perrusson.fr/associations-article-7-0-48.html
+
+  - id: bibliotheque-maurice-mardelle-perrusson
+    nom: Bibliothèque Maurice-Mardelle
+    commune: Perrusson
+    insee: "37183"
+    site: null
+    notes: >
+      Association déclarée le 25 février 1998 (RNA W373000134), avec son siège 5 rue de
+      l'École, adresse de la bibliothèque ; activité déclarée : bibliothèques. La bibliothèque
+      de Perrusson porte le nom du charpentier-poète
+      Maurice Mardelle (1886-1948), dont la mairie indique que les livres y sont en vente.
+      La bibliothèque accueille des conférences inscrites à l'agenda de l'office de tourisme.
+    sources:
+      - https://assoce.fr/waldec/W373000134/BIBLIOTHEQUE-MAURICE-MARDELLE
+      - https://www.perrusson.fr/un-peu-d-histoire-article-5-0-49.html
+      - https://loches-valdeloire.com/sit/conference-1940-comprendre-la-defaite-fmacen037v50z6d6/
