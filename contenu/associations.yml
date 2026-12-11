@@ -821,3 +821,46 @@ associations:
       - https://assoce.fr/waldec/W373000134/BIBLIOTHEQUE-MAURICE-MARDELLE
       - https://www.perrusson.fr/un-peu-d-histoire-article-5-0-49.html
       - https://loches-valdeloire.com/sit/conference-1940-comprendre-la-defaite-fmacen037v50z6d6/
+
+  - id: comite-des-fetes-de-saint-jean-saint-germain
+    nom: Comité des fêtes de Saint-Jean-Saint-Germain
+    commune: Saint-Jean-Saint-Germain
+    insee: "37222"
+    site: null
+    notes: >
+      Association déclarée le 13 mars 1996 (RNA W373000674), avec son siège place de la
+      Mairie ; objet déclaré : développer et harmoniser les activités d'animation culturelle
+      et de loisirs de la commune. Le calendrier municipal lui attribue notamment la fête de
+      la Saint-Jean (27 juin 2026). Aucune activité patrimoniale propre n'a été vérifiée.
+    sources:
+      - https://assoce.fr/waldec/W373000674/COMITE-DES-FETES-DE-SAINT-JEAN-SAINT-GERMAIN
+      - https://saintjeansaintgermain.fr/festivites-2016/
+
+  - id: association-de-saint-vincent-de-saint-jean-saint-germain
+    nom: Association de Saint-Vincent de Saint-Jean-Saint-Germain
+    commune: Saint-Jean-Saint-Germain
+    insee: "37222"
+    site: null
+    notes: >
+      Association déclarée le 24 décembre 2002 (RNA W373000492) pour la commémoration de
+      saint Vincent, patron des vignerons, et diverses animations communales. Elle figure
+      dans la liste des associations publiée par la mairie. Activité actuelle non vérifiée.
+    sources:
+      - https://assoce.fr/waldec/W373000492/ASSOCIATION-DE-SAINT-VINCENT-DE-SAINT-JEAN-SAINT-GERMAIN
+      - https://saintjeansaintgermain.fr/associations/
+
+  - id: historique-immersion
+    nom: Historique Immersion
+    commune: Saint-Jean-Saint-Germain
+    insee: "37222"
+    site: https://www.historique-immersion.fr
+    notes: >
+      Association déclarée le 21 août 2025 (RNA W373005764), dont le siège est à
+      Saint-Jean-Saint-Germain. Objet déclaré : valoriser le patrimoine et transmettre
+      l'histoire par la création artistique (expositions, spectacles, animations et ateliers
+      historiques). Son site présente des parcours et expositions immersifs conçus pour des
+      châteaux, musées et monuments ; aucune action à Saint-Jean-Saint-Germain même n'a été
+      relevée.
+    sources:
+      - https://assoce.fr/waldec/W373005764/HISTORIQUE-IMMERSION
+      - https://www.historique-immersion.fr
