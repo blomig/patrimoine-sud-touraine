@@ -864,3 +864,33 @@ associations:
     sources:
       - https://assoce.fr/waldec/W373005764/HISTORIQUE-IMMERSION
       - https://www.historique-immersion.fr
+
+  - id: comite-des-fetes-de-ferriere-sur-beaulieu
+    nom: Comité des fêtes de Ferrière-sur-Beaulieu
+    commune: Ferrière-sur-Beaulieu
+    insee: "37108"
+    site: null
+    notes: >
+      Association déclarée le 31 janvier 1952 (RNA W373000039), avec son siège à la mairie ;
+      objet déclaré : organisation de fêtes publiques. Le site de la mairie la fait naître en
+      septembre 1951. Elle organise un concours de belote en février et la Fête de la Grillade
+      (30 avril et 1er mai), avec brocante, randonnée et animations dans le centre-bourg et le
+      clos du Prieuré. Aucune activité patrimoniale propre n'a été vérifiée.
+    sources:
+      - https://assoce.fr/waldec/W373000039/COMITE-DES-FETES-DE-FERRIERE-SUR-BEAULIEU
+      - https://www.ferriere-sur-beaulieu.fr/fr/article/comite-des-fetes-29.html
+
+  - id: centre-eedf-du-puits-bertin
+    nom: Centre du Puits-Bertin des Éclaireuses et Éclaireurs de France
+    commune: Ferrière-sur-Beaulieu
+    insee: "37108"
+    site: https://centrelepuits-bertin.eedf.fr/
+    notes: >
+      Centre de plein air du mouvement de scoutisme laïque des Éclaireuses et Éclaireurs de
+      France, installé depuis le début des années 1960 dans les bâtiments de deux anciennes
+      fermes du Puits-Bertin, dont une longère en partie du XVe siècle. Un comité de gestion
+      bénévole entretient et restaure les bâtiments lors de chantiers. Il accueille des
+      groupes scouts, des associations et des particuliers.
+    sources:
+      - https://www.ferriere-sur-beaulieu.fr/fr/article/les-eclaireuses-et-eclaireurs-de-france-34.html
+      - https://centrelepuits-bertin.eedf.fr/
