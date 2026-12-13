@@ -894,3 +894,38 @@ associations:
     sources:
       - https://www.ferriere-sur-beaulieu.fr/fr/article/les-eclaireuses-et-eclaireurs-de-france-34.html
       - https://centrelepuits-bertin.eedf.fr/
+
+  - id: amicale-de-la-chapelle-saint-hippolyte
+    nom: Amicale de la Chapelle
+    commune: Saint-Hippolyte
+    insee: "37221"
+    site: null
+    notes: >
+      Association déclarée le 18 octobre 1984 (RNA W373000758), avec son siège à
+      Saint-Hippolyte ; objet déclaré : réunir les habitants de la commune, créer et animer
+      des loisirs et toutes autres manifestations. Son nom rappelle l'ancien nom de la
+      commune, la Chapelle-Saint-Hippolyte. Sur le site de la mairie, sa rubrique est
+      illustrée par le logo de la Foire aux entrecôtes, fête communale de septembre dont
+      la 40e édition était annoncée en 2025. Aucune activité patrimoniale propre n'a été
+      vérifiée.
+    sources:
+      - https://assoce.fr/waldec/W373000758/AMICALE-DE-LA-CHAPELLE
+      - https://sthippolyte37.com/vie-associative/
+
+  - id: unc-saint-hippolyte
+    nom: Union nationale des combattants, section de Saint-Hippolyte
+    commune: Saint-Hippolyte
+    insee: "37221"
+    site: null
+    notes: >
+      Association déclarée le 20 mars 1974 (RNA W373000334), fédérée à l'UNC d'Indre-et-Loire,
+      avec son siège au bourg ; objet déclaré : regrouper les anciens militaires d'Afrique du
+      Nord (1953-1962) et défendre leurs intérêts moraux et matériels. Le site de la mairie la
+      présente sous le nom « AFN = UNC ». Le discours d'inauguration de la stèle des combats
+      des 27 et 28 août 1944 (28 août 2024), publié dans la Gazette hippolytaine de 2025,
+      s'adresse aux associations patriotiques et remercie les présidents d'associations pour
+      leur aide.
+    sources:
+      - https://assoce.fr/waldec/W373000334/UNION-NATIONALE-DES-COMBATTANTS-FEDERATION-D-INDRE-ET-LOIRE-ASSOCIATION-FEDEREE-DE-SAINT-HIPPOLYTE
+      - https://sthippolyte37.com/vie-associative/
+      - https://sthippolyte37.com/wp-content/uploads/2025/03/Gazette2025.pdf
