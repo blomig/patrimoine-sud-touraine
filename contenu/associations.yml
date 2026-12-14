@@ -929,3 +929,52 @@ associations:
       - https://assoce.fr/waldec/W373000334/UNION-NATIONALE-DES-COMBATTANTS-FEDERATION-D-INDRE-ET-LOIRE-ASSOCIATION-FEDEREE-DE-SAINT-HIPPOLYTE
       - https://sthippolyte37.com/vie-associative/
       - https://sthippolyte37.com/wp-content/uploads/2025/03/Gazette2025.pdf
+
+  - id: avenir-musical-de-verneuil-sur-indre
+    nom: L'Avenir musical de Verneuil-sur-Indre
+    commune: Verneuil-sur-Indre
+    insee: "37269"
+    site: null
+    notes: >
+      Association déclarée le 15 septembre 1906 (RNA W373000024), avec son siège place de la
+      Mairie ; objet déclaré : exécution d'œuvres musicales. Selon le site de la mairie,
+      l'orchestre existe depuis 1906 et n'a connu que cinq chefs, dont Robert Doucet de 1932 à
+      1988 ; devenu orchestre d'harmonie, il répète chaque samedi soir. Il donne des concerts
+      dans la commune (concert de printemps, apéro-concert de décembre) et ouvre les cortèges
+      des cérémonies du souvenir.
+    sources:
+      - https://assoce.fr/waldec/W373000024/AVENIR-MUSICAL-DE-VERNEUIL-SUR-INDRE
+      - https://www.verneuil-sur-indre.fr/fr/categorie/musique-10.html
+      - https://www.verneuil-sur-indre.fr/fr/categorie/demain-et-hier-16.html
+
+  - id: comite-des-fetes-de-verneuil-sur-indre
+    nom: Comité des fêtes de Verneuil-sur-Indre
+    commune: Verneuil-sur-Indre
+    insee: "37269"
+    site: null
+    notes: >
+      Association déclarée le 25 juillet 1955 (RNA W373001559) ; objet déclaré : organiser des
+      réjouissances et fêtes diverses. Selon le site de la mairie, elle organise la Fête du
+      cochon grillé, grande fête annuelle de la commune, le samedi qui précède le 14 juillet,
+      sur le stade du bourg (concours de pétanque, repas de cochon de lait grillé, spectacle
+      et feu d'artifice). Aucune activité patrimoniale propre n'a été vérifiée.
+    sources:
+      - https://assoce.fr/waldec/W373001559/COMITE-DES-FETES-DE-VERNEUIL-SUR-INDRE
+      - https://www.verneuil-sur-indre.fr/fr/categorie/cochon-grille-14.html
+
+  - id: unc-verneuil-sur-indre-bridore
+    nom: Union nationale des combattants, association locale de Verneuil-sur-Indre - Bridoré
+    commune: Verneuil-sur-Indre
+    insee: "37269"
+    site: null
+    notes: >
+      Association déclarée le 12 août 1971 (RNA W373000338), fédérée à l'UNC d'Indre-et-Loire,
+      avec son siège à Verneuil-sur-Indre ; objet déclaré : regrouper les anciens militaires
+      d'Afrique du Nord (1953-1962) et défendre leurs intérêts moraux et matériels. Le site de
+      la mairie présente l'Union nationale des combattants comme l'association qui honore la
+      mémoire des morts pour la France ; la commune tient chaque 20 août une cérémonie à la
+      stèle du maquis Césario, en forêt de Verneuil.
+    sources:
+      - https://assoce.fr/waldec/W373000338/UNION-NATIONALE-DES-COMBATTANTS-FEDERATION-DEPARTEMENTALE-D-INDRE-ET-LOIRE-ASSOCIATION-LOCALE-FEDEREE-DE-VERNEUIL-SUR-INDRE-BRIDORE
+      - https://www.verneuil-sur-indre.fr/fr/article/vie-associative-7.html
+      - https://www.verneuil-sur-indre.fr/fr/article/archives-81.html
