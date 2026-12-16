@@ -28,6 +28,8 @@ sources:
     url: "https://lieuxditsdetouraine.blogspot.com/2021/05/saint-hippolyte-la-roche.html"
   - titre: "Saint-Hippolyte, Le Moulin-des-Bordes (blog Lieux-dits de Touraine)"
     url: "https://lieuxditsdetouraine.blogspot.com/2017/10/saint-hippolyte-le-moulin-des-bordes.html"
+  - titre: "Château de Bridoré (Wikipédia)"
+    url: "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Bridor%C3%A9"
 image: null
 ---
 
@@ -38,3 +40,5 @@ En 1728, la communauté compte quarante-cinq religieuses, vêtues de serge blanc
 À La Chapelle-Saint-Hippolyte (aujourd'hui Saint-Hippolyte), les Viantaises possédaient au XVIIIe siècle le fief de la paroisse et la dîme entière, selon Busserolle, ainsi que le fief de La Roche de 1717 à 1791, le moulin des Bordes, donné en 1704 par Anne-Louise de Boursault, et le fief de Villecuite, selon le blog Lieux-dits de Touraine (voir les fiches de Saint-Hippolyte).
 
 Le site accueille aujourd'hui les jardins partagés des Viantaises, gérés par l'association Les Petits Jardins de Beaulieu, une guinguette et un espace de jeux pour enfants.
+
+À Bridoré, la terre et le château passent aux Viantaises par l'acte du 10 avril 1717, par lequel Anne-Louise de Boursault leur vend le Bridoré, Villecuite et La Roche. La dame du Grand-Pressigny exerce le retrait féodal et prend possession du domaine le 15 février 1718, mais une transaction rend ensuite le Bridoré aux religieuses, qui le gardent jusqu'à la Révolution, selon Busserolle. Elles possédaient aussi les Défends et leur étang, vendu comme bien national en 1791 (voir les fiches de Bridoré).

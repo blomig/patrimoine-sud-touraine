@@ -978,3 +978,47 @@ associations:
       - https://assoce.fr/waldec/W373000338/UNION-NATIONALE-DES-COMBATTANTS-FEDERATION-DEPARTEMENTALE-D-INDRE-ET-LOIRE-ASSOCIATION-LOCALE-FEDEREE-DE-VERNEUIL-SUR-INDRE-BRIDORE
       - https://www.verneuil-sur-indre.fr/fr/article/vie-associative-7.html
       - https://www.verneuil-sur-indre.fr/fr/article/archives-81.html
+
+  - id: les-chevaliers-du-chateau-de-bridore
+    nom: Les Chevaliers du château de Bridoré
+    commune: Bridoré
+    insee: "37039"
+    site: null
+    notes: >
+      Association déclarée le 29 mars 2022 (RNA W373005593), dont le siège est au château de
+      Bridoré ; objet déclaré : organiser des événements culturels et non culturels valorisant
+      le château, financer des travaux d'entretien et de restauration du château et le
+      promouvoir. Le lien avec les Grandes Joutes organisées au château chaque mois de juin
+      (4e édition en 2025) n'est pas précisé par les sources consultées.
+    sources:
+      - https://assoce.fr/waldec/W373005593/LES-CHEVALIERS-DU-CHATEAU-DE-BRIDORE
+      - https://www.chateaudebridore.com/actualites
+
+  - id: comite-des-fetes-communales-de-bridore
+    nom: Comité des fêtes communales de Bridoré
+    commune: Bridoré
+    insee: "37039"
+    site: null
+    notes: >
+      Association déclarée le 29 mai 1996 (RNA W373000515), dernière déclaration en septembre
+      2026 ; objet déclaré : organiser, soutenir et favoriser les fêtes, manifestations et
+      animations communales ou associatives à Bridoré. Le site de la mairie cite la Fête du
+      plan d'eau, qui mobilise le village une fois par an ; l'organisateur n'y est pas nommé.
+      Aucune activité patrimoniale propre n'a été vérifiée.
+    sources:
+      - https://assoce.fr/waldec/W373000515/COMITE-DES-FETES-COMMUNALES-DE-BRIDORE-
+      - https://www.bridore.fr/
+
+  - id: anciens-combattants-de-bridore
+    nom: Association des anciens combattants de Bridoré
+    commune: Bridoré
+    insee: "37039"
+    site: null
+    notes: >
+      Association déclarée le 14 juin 1991 (RNA W373000094) ; objet déclaré : maintenir la
+      solidarité des anciens combattants. Elle figure, avec les AFN, dans la liste des
+      associations du site de la mairie. Il existe aussi une association locale de l'UNC
+      commune à Verneuil-sur-Indre et Bridoré (voir Verneuil-sur-Indre).
+    sources:
+      - https://assoce.fr/waldec/W373000094/ASSOCIATION-DES-ANCIENS-COMBATTANTS-DE-BRIDORE
+      - https://www.bridore.fr/associations-article-5-0-42.html
