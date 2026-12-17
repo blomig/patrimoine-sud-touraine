@@ -23,6 +23,12 @@ sources:
     url: "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Bridor%C3%A9"
   - titre: "Le Château de Bridoré dans l'histoire de France (site officiel du château de Bridoré)"
     url: "https://www.chateaudebridore.com/histoire-du-chateau"
+  - titre: "Saint-Flovier, Sainte-Julitte (blog Lieux-dits de Touraine)"
+    url: "https://lieuxditsdetouraine.blogspot.com/2020/11/saint-flovier-sainte-julitte.html"
+  - titre: "Saint-Flovier, Le Roulet (blog Lieux-dits de Touraine)"
+    url: "https://lieuxditsdetouraine.blogspot.com/2016/08/saint-flovier-le-roulet.html"
+  - titre: "Saint-Flovier (Wikipédia)"
+    url: "https://fr.wikipedia.org/wiki/Saint-Flovier"
 image:
   url: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Blason_famille_fr_Le_Meingre.svg"
   page_commons: "https://commons.wikimedia.org/wiki/File:Blason_famille_fr_Le_Meingre.svg"
@@ -37,3 +43,5 @@ Homme de guerre de la guerre de Cent Ans, il est fait maréchal de France le 21 
 Il meurt en Bourgogne en mars 1368, à Dijon selon Busserolle, et il est inhumé dans la collégiale Saint-Martin de Tours. Sa veuve se remarie avec le chevalier Maurice Mauvinet. Ses fils Jean II et Geoffroy sont à leur tour seigneurs du Bridoré.
 
 Aucun portrait libre de Jean Ier n'a été trouvé : l'image montre les armoiries de la famille Le Meingre (d'argent à l'aigle bicéphale de gueules).
+
+Par son mariage avec Florie de Linières, Jean Ier est aussi seigneur de la châtellenie de Sainte-Julitte, aujourd'hui à Saint-Flovier ; son fils Jean II la vend vers 1390 à Guy de Craon, selon Lieux-dits de Touraine. En 1362, il lève une contribution sur toute la châtellenie de Loches pour racheter aux Anglais la forteresse voisine du Roulet, prise en 1359 (voir les fiches de Saint-Flovier).

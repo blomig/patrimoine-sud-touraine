@@ -1022,3 +1022,63 @@ associations:
     sources:
       - https://assoce.fr/waldec/W373000094/ASSOCIATION-DES-ANCIENS-COMBATTANTS-DE-BRIDORE
       - https://www.bridore.fr/associations-article-5-0-42.html
+
+  - id: comite-des-fetes-de-saint-flovier
+    nom: Comité des fêtes de Saint-Flovier
+    commune: Saint-Flovier
+    insee: "37218"
+    site: null
+    notes: >
+      Association déclarée le 13 décembre 1972 (RNA W373000550), dernière déclaration en mars
+      2020, siège place du 8-Mai ; objet déclaré : organiser des représentations théâtrales,
+      artistiques et musicales et des manifestations sportives et culturelles. Selon l'annuaire
+      de la mairie, elle organise la brocante du troisième dimanche de septembre et la fête des
+      Bûchettes, le dernier samedi de juillet (voir l'agenda).
+    sources:
+      - https://assoce.fr/waldec/W373000550/COMITE-DES-FETES-DE-SAINT-FLOVIER
+      - https://www.saint-flovier.fr/associations/15118
+
+  - id: comite-de-gestion-du-presbytere-de-saint-flovier
+    nom: Comité de gestion du presbytère de Saint-Flovier
+    commune: Saint-Flovier
+    insee: "37218"
+    site: null
+    notes: >
+      Association déclarée le 8 juin 1970 (RNA W373001733), toujours indiquée comme active au
+      répertoire, sans déclaration depuis 1970 ; objet déclaré : remise en état et entretien
+      du presbytère. Elle n'apparaît pas dans l'annuaire des associations de la mairie : son
+      activité actuelle reste à vérifier.
+    sources:
+      - https://assoce.fr/waldec/W373001733/COMITE-DE-GESTION-DU-PRESBYTERE-DE-ST-FLOVIER
+
+  - id: fnaca-afn-saint-flovier
+    nom: Comité local FNACA (anciens d'Afrique du Nord) de Saint-Flovier
+    commune: Saint-Flovier
+    insee: "37218"
+    site: null
+    notes: >
+      Association déclarée le 12 juin 1967 (RNA W373001768), dernière déclaration en juillet
+      2024 ; objet déclaré : renforcer la solidarité entre anciens appelés en Afrique du Nord.
+      Selon la mairie, le comité a reçu son drapeau le 9 mai 1966 devant le monument aux morts
+      et participe chaque année aux commémorations du 19 mars, du 8 mai, du 14 juillet et du
+      11 novembre.
+    sources:
+      - https://assoce.fr/waldec/W373001768/COMITE-LOCAL-DE-FEDERATION-DES-ANCIENS-D-A-F-N
+      - https://www.saint-flovier.fr/associations/15195
+
+  - id: souvenir-de-la-bataille-de-pechoire
+    nom: Association pour le souvenir de la bataille de Péchoire
+    commune: Saint-Flovier
+    insee: "37218"
+    site: null
+    notes: >
+      Association constituée par les maires d'Azay-le-Ferron, Charnizay, Obterre et
+      Saint-Flovier, l'Amicale des anciens du maquis d'Épernon, le Souvenir français et
+      l'Amicale du 3e RPIMa, selon l'annuaire de la mairie. Elle organise la commémoration de
+      l'affrontement du 23 juillet 1944 à Péchoire, en forêt de Preuilly, sur la route
+      d'Azay-le-Ferron à Charnizay, où une stèle et huit cénotaphes rappellent les maquisards
+      des bataillons d'Épernon et Carol tués lors de l'encerclement. Le siège et le numéro RNA
+      n'ont pas été vérifiés ; le lieu du combat est hors de la commune.
+    sources:
+      - https://www.saint-flovier.fr/associations/250896
+      - https://www.brenne-au-coeur.com/index.php/2024/03/02/laffrontement-de-pechoire-23-juillet-1944/communes/azay-le-ferron-communes/5334/
