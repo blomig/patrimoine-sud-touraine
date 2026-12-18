@@ -117,10 +117,13 @@ associations:
       avec Guillaume Parpaite-Larguier, archéologue et médiateur scientifique
       au musée de la Préhistoire du Grand-Pressigny. Un article la dit
       « chère à Joël Joubert ». Le contenu des articles n'a pas été recopié.
+      Déclarée le 8 novembre 2019 (RNA W373005491) avec un objet axé sur la protection
+      de l'environnement, des chemins ruraux et de randonnée et l'inventaire de biodiversité.
       Site officiel non identifié lors de la collecte.
     sources:
       - https://www.renaissancelochoise.com/actualite-7592-betz-le-chateau-betz-se-balade-avec-betz-stioles-cie
       - https://www.renaissancelochoise.com/actualite-7732-betz-le-chateau-betz-stioles-cie-evoque-l-alimentation-neolithique
+      - https://www.assoce.fr/waldec/W373005491/BETZ-STIOLES-CIE
 
   - id: amis-rene-boylesve
     nom: Les Amis de René Boylesve
@@ -1082,3 +1085,43 @@ associations:
     sources:
       - https://www.saint-flovier.fr/associations/250896
       - https://www.brenne-au-coeur.com/index.php/2024/03/02/laffrontement-de-pechoire-23-juillet-1944/communes/azay-le-ferron-communes/5334/
+
+  - id: les-em-betz-lisseurs-du-chateau
+    nom: Les Em-Betz-Lisseurs du Château
+    commune: Betz-le-Château
+    insee: "37026"
+    site: https://www.souterrainsdebetzlechateau.com/
+    notes: >
+      Association déclarée le 28 mai 2021 (RNA W373005558, dernière déclaration en août 2026),
+      siège au 1 Le Château ; objet déclaré : faire découvrir le château, les souterrains et le
+      patrimoine en organisant des visites guidées, des manifestations culturelles, festives ou
+      touristiques et mettre en valeur le château. Ses membres assurent les visites estivales
+      des souterrains et du château (voir l'agenda).
+    sources:
+      - https://assoce.fr/waldec/W373005558/LES-EM-BETZ-LISSEURS-DU-CHATEAU
+      - https://www.souterrainsdebetzlechateau.com/
+      - https://turonensis.fr/categories/communes-de-touraine/betz-le-chateau
+
+  - id: association-castelbessine
+    nom: Association Castelbessine
+    commune: Betz-le-Château
+    insee: "37026"
+    site: null
+    notes: >
+      Association déclarée le 9 mai 2016 (RNA W373002191, dernière déclaration en mai 2025),
+      siège à la mairie (2 rue Gilles-de-Betz) ; objet déclaré : assurer l'organisation et la
+      gestion des animations communales. Aucune activité patrimoniale propre n'a été vérifiée.
+    sources:
+      - https://assoce.fr/waldec/W373002191/ASSOCIATION-CASTELBESSINE
+
+  - id: union-musicale-de-betz-le-chateau
+    nom: Union Musicale de Betz-le-Château
+    commune: Betz-le-Château
+    insee: "37026"
+    site: null
+    notes: >
+      Association déclarée le 29 décembre 1950 (RNA W373002008), siège à la mairie ; objet
+      déclaré : promouvoir l'éducation par les activités musicales, création d'une société de
+      musique, clique, fanfare et cours de solfège. Son activité actuelle reste à vérifier.
+    sources:
+      - https://assoce.fr/waldec/W373002008/UNION-MUSICALE-DE-BETZ-LE-CHATEAU

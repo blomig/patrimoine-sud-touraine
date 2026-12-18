@@ -33,6 +33,10 @@ sources:
     url: "https://lieuxditsdetouraine.blogspot.com/2020/11/saint-flovier-sainte-julitte.html"
   - titre: "L'ancienne église de Saint-Flovier (dossier PDF, site de la mairie de Saint-Flovier)"
     url: "https://def773hwqc19t.cloudfront.net/website/uploads/3105/2023/site-l-ancienne-eglise.pdf"
+  - titre: "Betz-le-Château, notice de Turonensis (histoire et patrimoine des communes de Touraine)"
+    url: "https://turonensis.fr/categories/communes-de-touraine/betz-le-chateau"
+  - titre: "Histoire : les cloches (site officiel de la mairie de Betz-le-Château)"
+    url: "https://www.mairiedebetzlechateau.fr/histoire-article-6-61.html"
 image:
   url: "https://upload.wikimedia.org/wikipedia/commons/4/45/Eus%C3%A8be_Jacques_Chaspoux_de_Verneuil.jpg"
   page_commons: "https://commons.wikimedia.org/wiki/File:Eus%C3%A8be_Jacques_Chaspoux_de_Verneuil.jpg"
@@ -49,3 +53,5 @@ Son fils Eusèbe-Félix (1720-1791), deuxième marquis, lui succède comme intro
 Le portrait d'Eusèbe-Jacques Chaspoux est de Hyacinthe Rigaud (1733).
 
 À Saint-Flovier, son père Jacques Chaspoux achète vers 1690 les terres de Saint-Flovier et du Roulet, et sa mère, Claire Renaudot, devenue veuve, acquiert Sainte-Julitte par actes de 1707 et 1708. Une sœur d'Eusèbe-Jacques, Marie-Claire, morte à treize ans, est inhumée dans l'église de Saint-Flovier ; son tombeau a été transféré dans la nouvelle église après 1883, selon la mairie (voir les fiches de Saint-Flovier).
+
+À Betz-le-Château, Jacques II Chaspoux acquiert la châtellenie en 1706 auprès des héritiers de Louis III de Couhé-Lusignan, avant son union au marquisat de Verneuil en 1746. Eusèbe-Félix fonde en 1780 à La Philipponnière une commanderie de l'ordre des Hospitaliers (sous le nom de commanderie de Verneuil) et est en 1786 le parrain de la cloche Christine de l'église Saint-Étienne, avec pour marraine sa fille Anne-Michelle-Isabelle, marquise de Menou, à qui passe ensuite le château de Betz jusqu'à sa vente en 1833 (voir les fiches de Betz-le-Château).
