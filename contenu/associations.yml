@@ -1142,3 +1142,28 @@ associations:
     sources:
       - https://www.net1901.org/association/FERRIERE-LARCON-HISTOIRE-ET-PATRIMOINE,296402.html
       - https://www.assoce.fr/waldec/W373000251/FERRIERE-LARCON-HISTOIRE-ET-PATRIMOINE
+
+  - id: paulmy-animations
+    nom: Paulmy Animations
+    commune: Paulmy
+    insee: "37181"
+    site: https://www.paulmy.fr/fr/article/paulmy-animations-324.html
+    notes: >
+      Association d'animation locale qui organise la Fête du Printemps, les
+      brocantes de printemps et d'été autour du plan d'eau, la Fête de la
+      musique et les festivités du 14 Juillet à Paulmy.
+    sources:
+      - https://www.paulmy.fr/fr/article/paulmy-animations-324.html
+
+  - id: paulmy-les-amis-du-chatelier
+    nom: Les Amis du Châtelier (dissoute en 2024)
+    commune: Paulmy
+    insee: "37181"
+    site: null
+    notes: >
+      Association culturelle et patrimoniale qui œuvrait à la mise en valeur
+      du château du Châtelier par des manifestations culturelles en milieu
+      rural ; déclarée dissoute le 18 janvier 2024 selon les répertoires RNA.
+    sources:
+      - https://www.net1901.org/association/LES-AMIS-DU-CHATELIER,927790.html
+      - https://assoce.fr/departement/37/INDRE-ET-LOIRE/commune/37181/Paulmy
