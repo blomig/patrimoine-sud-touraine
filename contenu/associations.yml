@@ -1167,3 +1167,45 @@ associations:
     sources:
       - https://www.net1901.org/association/LES-AMIS-DU-CHATELIER,927790.html
       - https://assoce.fr/departement/37/INDRE-ET-LOIRE/commune/37181/Paulmy
+
+  - id: neuilly-le-brignon-comite-des-fetes
+    nom: Comité des fêtes de Neuilly-le-Brignon
+    commune: Neuilly-le-Brignon
+    insee: "37168"
+    site: null
+    notes: >
+      Association collégiale qui organise un grand nombre de fêtes tout au long
+      de l'année, notamment la brocante du premier dimanche d'avril, un concours
+      de pétanque, la randonnée semi-nocturne et les animations du 14 Juillet.
+      Elle loue également des tables, des bancs et de la vaisselle.
+    sources:
+      - https://www.neuillylebrignon.fr/le-comit-des-f-tes-article-5-14.html
+      - https://www.neuillylebrignon.fr/galerie-photo-article-1-28.html
+      - https://www.neuillylebrignon.fr/medias/Bulletins_infos_58_Vdef-1.pdf
+
+  - id: neuilly-le-brignon-club-de-l-amitie
+    nom: Club de l'Amitié de Neuilly-le-Brignon
+    commune: Neuilly-le-Brignon
+    insee: "37168"
+    site: null
+    notes: >
+      Association locale qui se réunit tous les vendredis après-midi à la salle
+      des associations, organise des repas (goûter de rentrée, repas de Noël) et
+      propose des voyages.
+    sources:
+      - https://www.neuillylebrignon.fr/le-club-de-l-amiti-article-5-15.html
+      - https://www.neuillylebrignon.fr/medias/Bulletins_infos_58_Vdef-1.pdf
+
+  - id: neuilly-le-brignon-unc-afn
+    nom: UNC AFN de Neuilly-le-Brignon
+    commune: Neuilly-le-Brignon
+    insee: "37168"
+    site: null
+    notes: >
+      Section locale d'anciens combattants recensée parmi les associations de la
+      commune par le site de la mairie. Elle participe, avec les autres
+      associations, aux cérémonies commémoratives (11 Novembre, cérémonie de la
+      guerre d'Algérie).
+    sources:
+      - https://www.neuillylebrignon.fr/unc-afn-article-5-17.html
+      - https://www.neuillylebrignon.fr/medias/Bulletins_infos_58_Vdef-1.pdf
